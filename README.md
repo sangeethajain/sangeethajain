@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Sangeetha Jain 👋
 
-<!--
-**sangeethajain/sangeethajain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Engineer transitioning into Backend & Test Automation
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 1.5+ years experience in Manual Testing (Web + Salesforce)
+* Strong in Functional, API, and UI Testing
+* Currently learning Backend + Automation (Java, Spring Boot)
+
+---
+
+## 🛠 Tech Skills
+
+* **Languages:** Java
+* **Backend:** Spring Boot, REST APIs, JPA
+* **Testing:** JUnit, Mockito, MockMvc, Postman
+* **Database:** SQL (H2)
+* **Tools:** Jira, Zephyr, Git
+
+---
+
+## 📌 Projects
+
+### 🔹 Network Orchestrator API
+
+* Built REST APIs to manage network devices
+* Implemented device restart workflow (ACTIVE → RESTARTING → ACTIVE)
+* Added unit tests (Mockito) and integration tests (MockMvc)
+
+### 🔹 Task Management API
+
+* Developed task management REST APIs
+* Implemented validation using @Valid
+* Added global exception handling
+
+---
+
+## 📫 Connect with me
+
+* LinkedIn: https://www.linkedin.com/in/sangeethajain/
+* GitHub: https://github.com/sangeethajain
